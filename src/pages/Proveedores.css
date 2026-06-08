@@ -1,0 +1,117 @@
+.proveedores {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.proveedores h1 {
+    color: #1B3A6B;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.proveedores__formulario {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-end;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.proveedores__formulario button {
+    background-color: #2E6DA4;
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    height: fit-content;
+}
+
+.proveedores__formulario button:hover {
+    background-color: #1B3A6B;
+}
+
+.proveedores__mensaje {
+    text-align: center;
+    color: #6C757D;
+    padding: 3rem;
+}
+
+.proveedores__error {
+    text-align: center;
+    color: #DC3545;
+    padding: 1.5rem;
+    background: #fff5f5;
+    border-radius: 8px;
+    border: 1px solid #DC3545;
+}
+
+.proveedor__card {
+    background: white;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.10);
+    border: 1px solid #E0E0E0;
+}
+
+.proveedor__card h2 {
+    color: #1B3A6B;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #F5F7FA;
+}
+
+.proveedor__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.form-error {
+  display: block;
+  color: #DC3545;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #fff5f5;
+  border: 1px solid #DC3545;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.proveedores__alerta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #DC3545;
+  background-color: #fff5f5;
+  border: 1px solid #DC3545;
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.proveedor__acciones {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #F5F7FA;
+}
+
+@media (max-width: 600px) {
+    .proveedores__formulario {
+        flex-direction: column;
+    }
+
+    .proveedor__grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f5f7fa;
+  color: #1a1a2e;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  background: #F0A500;
+  color: #1A1A2E;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  z-index: 999;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0;
+}

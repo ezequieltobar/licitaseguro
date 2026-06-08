@@ -1,0 +1,142 @@
+.detalle {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.detalle__volver {
+    background: none;
+    border: none;
+    color: #2E6DA4;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+}
+
+.detalle__volver:hover {
+    color: #1B3A6B;
+}
+
+.detalle__card {
+    background: white;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.10);
+    border: 1px solid #E0E0E0;
+}
+
+.detalle__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid #F5F7FA;
+}
+
+.detalle__header h1 {
+    color: #1B3A6B;
+    font-size: 1.4rem;
+    line-height: 1.4;
+    flex: 1;
+}
+
+.detalle__estado {
+    background-color: #2E6DA4;
+    color: white;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.detalle__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.detalle__item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.detalle__label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #6C757D;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.detalle__valor {
+    font-size: 1rem;
+    color: #1A1A2E;
+}
+
+.detalle__descripcion {
+    padding-top: 1.5rem;
+    border-top: 2px solid #F5F7FA;
+}
+
+.detalle__descripcion h2 {
+    color: #1B3A6B;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.detalle__descripcion p {
+    color: #6C757D;
+    line-height: 1.7;
+}
+
+.detalle__mensaje {
+    text-align: center;
+    color: #6C757D;
+    padding: 3rem;
+}
+
+.detalle__error {
+    text-align: center;
+    color: #DC3545;
+    padding: 3rem;
+    background: #fff5f5;
+    border-radius: 8px;
+    border: 1px solid #DC3545;
+}
+
+.detalle__items {
+  padding-top: 1.5rem;
+  border-top: 2px solid #F5F7FA;
+  margin-top: 1.5rem;
+}
+
+.detalle__items h2 {
+  color: #1B3A6B;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.item__fila {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #F5F7FA;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid #E0E0E0;
+}
+
+@media (max-width: 768px) {
+  .item__fila {
+    grid-template-columns: 1fr;
+  }
+}
