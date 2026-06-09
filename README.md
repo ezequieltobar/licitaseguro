@@ -23,6 +23,7 @@ proveedores por RUT.
 ---
 
 ## Estructura del proyecto
+```
 licitaseguro/
 ├── public/
 ├── src/
@@ -52,6 +53,7 @@ licitaseguro/
 │   └── index.css
 ├── mockup.pdf                # Mockups diseñados en Balsamiq
 └── README.md
+```
 ---
 
 ## Instalación y ejecución
