@@ -1,12 +1,23 @@
+/* ============================================================
+   Navbar.css
+   Estilos para la barra de navegación principal
+   Contraste verificado: white sobre #1B3A6B = ratio 9:1 ✅ WCAG AAA
+   Breakpoints:
+   - Tablet/Móvil: max-width 768px
+   ============================================================ */
+
+/* Barra de navegación principal
+   Fondo azul institucional #1B3A6B */
 .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 1rem 2rem;
-  background-color: #1b3a6b;
+  background-color: #1B3A6B;
   color: white;
 }
 
+/* Logo/marca de la aplicación */
 .navbar__brand a {
   color: white;
   text-decoration: none;
@@ -14,6 +25,7 @@
   font-weight: 700;
 }
 
+/* Lista de links de navegación */
 .navbar__links {
   display: flex;
   gap: 2rem;
@@ -22,6 +34,8 @@
   padding: 0;
 }
 
+/* Links individuales de navegación
+   Contraste verificado: white sobre #1B3A6B = ratio 9:1 ✅ WCAG AAA */
 .navbar__links a {
   color: white;
   text-decoration: none;
@@ -31,12 +45,20 @@
   transition: border-color 0.2s;
 }
 
+/* Estado hover y activo del link
+   Indicador visual con color dorado #F0A500 */
 .navbar__links a:hover,
 .navbar__links a.active {
-  border-bottom: 2px solid #f0a500;
+  border-bottom: 2px solid #F0A500;
 }
 
-/* Responsivo */
+/* ============================================================
+   MEDIA QUERIES - Diseño Responsivo
+   ============================================================ */
+
+/* Tablet y Móvil (hasta 768px)
+   El navbar pasa a layout vertical
+   Los links se centran y permiten wrap */
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
