@@ -68,11 +68,21 @@ cd licitaseguro
 # Instalar dependencias
 npm install
 
+# Configurar variables de entorno
+cp .env.example .env
+# Edita .env y agrega tu ticket de Mercado Público en VITE_MP_TICKET
+
 # Ejecutar en desarrollo
 npm run dev
 ```
 
 La aplicación estará disponible en `http://localhost:5173`
+
+### Ticket de la API
+
+La API de Mercado Público requiere un **ticket** de acceso. Puedes solicitarlo gratis en el [portal de la API de Mercado Público](https://api.mercadopublico.cl). El ticket se lee desde la variable de entorno `VITE_MP_TICKET` y no se guarda en el código fuente; el archivo `.env` está excluido del repositorio mediante `.gitignore`.
+
+> Nota: como es una aplicación frontend, Vite incluye el ticket en el bundle final. Para un entorno de producción conviene llamar a la API desde un backend o proxy propio que mantenga el ticket en el servidor.
 
 ---
 

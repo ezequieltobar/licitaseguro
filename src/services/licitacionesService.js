@@ -4,8 +4,15 @@
 // Documentación oficial: https://api.mercadopublico.cl
 // ============================================================
 
-// Ticket de acceso proporcionado por el Instituto
-const TICKET = 'AC3A098B-4CD0-41AF-81A5-41284248419B'
+// Ticket de acceso a la API, leído desde la variable de entorno VITE_MP_TICKET
+// (definida en el archivo .env, que no se sube al repositorio)
+const TICKET = import.meta.env.VITE_MP_TICKET
+
+if (!TICKET) {
+  console.error(
+    'Falta VITE_MP_TICKET. Copia .env.example como .env y agrega tu ticket de Mercado Público.'
+  )
+}
 
 // URL base de la API pública de Mercado Público
 const BASE_URL = 'https://api.mercadopublico.cl/servicios/v1/publico'
